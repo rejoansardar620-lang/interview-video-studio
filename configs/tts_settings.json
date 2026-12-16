@@ -1,0 +1,70 @@
+{
+  "tts_engine": "Gemini Built-in TTS (text_to_speech:generate_speech)",
+  "native_output_format": {
+    "container": "WAV",
+    "sample_rate_hz": 24000,
+    "channels": 1,
+    "bit_depth": 16,
+    "encoding": "PCM signed 16-bit little-endian"
+  },
+  "mastered_broadcast_format": {
+    "codec": "AAC-LC",
+    "bitrate": "320k",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "loudness_filter": "loudnorm=I=-14.0:TP=-1.5:LRA=7.0",
+    "target_lufs": -14.0,
+    "max_true_peak_dbtp": -1.2
+  },
+  "acts": {
+    "act1_interviewer_question": {
+      "speaker_role": "INTERVIEWER",
+      "gemini_tts_voice": "Kore",
+      "language": "en-US",
+      "style_direction": "Calm, crisp, professional female hiring manager asking a direct interview question at natural conversational pace.",
+      "target_word_count": "5-14 words",
+      "target_duration_sec": "1.5-4.3",
+      "filename_pattern": "v6_q{q_num:02d}_act1_kore.wav",
+      "assembler_padding_sec": {
+        "pad_start_sec": 0.15,
+        "pad_end_sec": 0.30
+      },
+      "word_alignment": "Wav2Vec2 CTC forced alignment (facebook/wav2vec2-base-960h, 20ms precision)"
+    },
+    "act2_documentary_explainer": {
+      "speaker_role": "COACH",
+      "gemini_tts_voice": "Puck",
+      "language": "en-US",
+      "style_direction": "Authoritative, energetic documentary coach breaking down a 3-part interview strategy with clear micro-pauses between parts and ending with 'Now, let's take an example.'",
+      "target_word_count": "75-95 words",
+      "target_duration_sec": "30.0-39.0",
+      "filename_pattern": "q{q_num:02d}_explainer_puck.wav",
+      "assembler_padding_sec": {
+        "pad_start_sec": 0.0,
+        "pad_end_sec": 0.0
+      },
+      "post_processing": "Mixed with subtle ambient underscore (-24 dB ducked) and synthesized UI whoosh/pop SFX, mastered to -14.0 LUFS."
+    },
+    "act3_candidate_example_answer": {
+      "speaker_role": "CANDIDATE",
+      "gemini_tts_voice": "Puck",
+      "language": "en-US",
+      "style_direction": "Confident, warm, grounded software engineer giving a structured 3-part concrete example with specific metrics and natural breath pauses.",
+      "target_word_count": "75-86 words",
+      "target_duration_sec": "28.5-36.0",
+      "filename_pattern": "v6_q{q_num:02d}_act3_30s_puck.wav",
+      "assembler_padding_sec": {
+        "pad_start_sec": 0.15,
+        "pad_end_sec": 0.55
+      },
+      "word_alignment": "Wav2Vec2 CTC forced alignment (facebook/wav2vec2-base-960h, 20ms precision)",
+      "outro_fade_sec": 0.55
+    }
+  },
+  "script_writing_rules_for_tts": [
+    "Spell out numbers and percentages in words (e.g., 'sixty-five percent', 'thirty-minute rule') so both Gemini TTS pronunciation and Wav2Vec2 CTC forced alignment match 1:1.",
+    "Avoid abbreviations or symbols like '%' or '&' in TTS scripts; write 'percent' and 'and'.",
+    "Keep sentences crisp (10-18 words) with natural commas and periods so Gemini TTS inserts clean 0.35s-0.65s breath pauses for subtitle chunk breaks.",
+    "End every Act 2 documentary script with the exact handoff sentence: 'Now, let's take an example.'"
+  ]
+}

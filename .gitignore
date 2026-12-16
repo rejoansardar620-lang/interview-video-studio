@@ -9,6 +9,7 @@ venv/
 
 # Rendered Media & Large Binary Assets (keep repo lightweight!)
 *.mp4
+!examples/*.mp4
 *.mov
 *.mkv
 *.wav
@@ -17,8 +18,10 @@ venv/
 *.npy
 *.npz
 output/*.mp4
+!examples/*.mp4
 output/*.srt
 assets/ext_clips/*.mp4
+!examples/*.mp4
 assets/tts_wavs/*.wav
 studio_work/
 
@@ -33,3 +36,7 @@ qa_*.png
 *.pem
 *.key
 *token*
+
+# Allow reference videos & SRTs in examples/ (MP4s tracked via Git LFS)
+!examples/*.mp4
+!examples/*.srt

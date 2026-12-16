@@ -54,3 +54,8 @@ Always follow this exact sequence for every new batch of questions:
    - Standard episode structure is strictly 3 Acts: **Act 1 (Question) -> Act 2 (30s+ Documentary Explainer) -> Act 3 (~30s Live Example Answer + 0.55s fade-to-black)**.
 
 5. **Always keep `ffmpeg -threads 1` per parallel worker** and use unique `/dev/shm/v6_qXX_*` temp filenames so concurrent agents never collide.
+
+
+## Built-in Gemini TTS Settings
+
+Always load [`configs/tts_settings.json`](configs/tts_settings.json) and follow [`docs/TTS_GUIDE.md`](docs/TTS_GUIDE.md) (`Kore` for Act 1 Interviewer, `Puck` for Act 2 Documentary Coach and Act 3 Candidate Example Answer, native `24kHz` mono 16-bit WAV -> mastered `-14.0 LUFS` `48kHz` stereo AAC).

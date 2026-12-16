@@ -105,6 +105,19 @@ python3 scripts/merge_series.py \
 
 ---
 
+
+---
+
+## Reference Videos (Git LFS) & Gemini TTS Configuration
+
+- **Reference 1080p Videos (`examples/`, tracked via Git LFS)**:
+  - `examples/q02_greatest_strengths_animation_30s_1080p.mp4` — Standalone 33.67s Act 2 Documentary Animation explainer
+  - `examples/interview_q02_greatest_strengths_complete_v6_1080p.mp4` — Complete 3-Act Episode (`72.42s`)
+  - `examples/interview_q03_biggest_weakness_complete_v6_1080p.mp4` — Complete 3-Act Episode (`64.75s`)
+- **Built-in Gemini TTS Settings (For Neon & AI Agents)**:
+  - Human-readable guide: [`docs/TTS_GUIDE.md`](docs/TTS_GUIDE.md)
+  - Machine-readable config: [`configs/tts_settings.json`](configs/tts_settings.json)
+
 ## Contributing & AI Agents
 - **AI Agents**: Read [`AGENTS.md`](AGENTS.md) before running or modifying the pipeline.
 - **Contributors**: Read [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
