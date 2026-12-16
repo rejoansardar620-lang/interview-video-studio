@@ -1,0 +1,39 @@
+1
+00:00:00,010 --> 00:00:02,530
+When an interviewer asks why you want this role,
+
+2
+00:00:02,820 --> 00:00:05,750
+never say you just need a job or any opening.
+
+3
+00:00:06,370 --> 00:00:08,850
+They want to know why this exact seat excites you.
+
+4
+00:00:09,600 --> 00:00:11,380
+Follow a simple three-part structure.
+
+5
+00:00:11,910 --> 00:00:15,280
+First, highlight what you genuinely enjoy building as an engineer.
+
+6
+00:00:15,990 --> 00:00:21,270
+Second, connect that passion directly to the specific tech stack and problems in the job description.
+
+7
+00:00:22,060 --> 00:00:25,490
+Third, show how this role aligns with your long-term growth path.
+
+8
+00:00:26,160 --> 00:00:26,800
+Keep it genuine,
+
+9
+00:00:27,110 --> 00:00:28,510
+tailored, and forward-looking.
+
+10
+00:00:29,170 --> 00:00:30,080
+Now, let's take an example.

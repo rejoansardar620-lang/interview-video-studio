@@ -1,0 +1,81 @@
+1
+00:00:00,230 --> 00:00:04,449
+Describe a time you had a
+disagreement with a teammate or peer.
+
+2
+00:00:04,875 --> 00:00:10,875
+When an interviewer asks about a team disagreement,
+never attack your teammate or act stubborn.
+
+3
+00:00:11,705 --> 00:00:17,155
+Great engineering teams separate ego from
+technical decisions so the best solution wins.
+
+4
+00:00:17,885 --> 00:00:22,025
+First, show that you listened carefully to
+understand your teammate's point of view.
+
+5
+00:00:22,565 --> 00:00:28,465
+Second, shift the debate from personal opinions
+to objective requirements and real trade-offs.
+
+6
+00:00:29,405 --> 00:00:34,785
+Third, highlight how the whole team aligned
+smoothly and shipped a stronger result together.
+
+7
+00:00:35,655 --> 00:00:38,955
+Keep your tone respectful,
+objective, and collaborative.
+
+8
+00:00:39,895 --> 00:00:40,825
+Now, let's take an example.
+
+9
+00:00:41,270 --> 00:00:42,610
+On a college web application,
+
+10
+00:00:43,051 --> 00:00:45,691
+a teammate and I disagreed on
+which database to choose.
+
+11
+00:00:46,452 --> 00:00:49,293
+He favored a NoSQL store
+for quick prototyping,
+
+12
+00:00:49,713 --> 00:00:53,514
+while I preferred a relational database
+for our tightly linked user permissions.
+
+13
+00:00:54,454 --> 00:00:57,875
+Instead of arguing opinions,
+I listened to his speed concerns
+
+14
+00:00:58,456 --> 00:01:01,256
+and suggested we write a quick
+one-page trade-off matrix
+
+15
+00:01:01,736 --> 00:01:05,378
+comparing query complexity,
+data integrity, and setup time.
+
+16
+00:01:06,498 --> 00:01:11,459
+Seeing the data objectively, we aligned on
+PostgreSQL with clean ORM migrations and
+
+17
+00:01:11,660 --> 00:01:12,880
+shipped smoothly ahead of schedule.

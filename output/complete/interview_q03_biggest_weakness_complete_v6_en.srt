@@ -1,0 +1,89 @@
+1
+00:00:00,211 --> 00:00:01,848
+What is your biggest weakness?
+
+2
+00:00:02,292 --> 00:00:09,162
+When an interviewer asks about your biggest weakness,
+skip fake clichés like saying you work too hard or care too much.
+
+3
+00:00:09,462 --> 00:00:11,182
+Recruiters spot those instantly.
+
+4
+00:00:11,732 --> 00:00:14,002
+Instead, use a simple
+three-part structure.
+
+5
+00:00:14,612 --> 00:00:19,072
+First, share one honest past struggle
+that is real, not a deal-breaker.
+
+6
+00:00:19,662 --> 00:00:24,052
+Second, explain the exact impact it
+used to have on your speed or workflow.
+
+7
+00:00:24,702 --> 00:00:28,942
+Third, spend most of your answer showing
+the concrete system you built to fix it.
+
+8
+00:00:29,552 --> 00:00:30,522
+Keep it self-aware,
+
+9
+00:00:30,892 --> 00:00:32,592
+honest, and growth-focused.
+
+10
+00:00:32,942 --> 00:00:34,002
+Now, let's take an example.
+
+11
+00:00:34,315 --> 00:00:38,338
+Earlier in my projects, I sometimes
+spent too long trying to solve a
+
+12
+00:00:38,438 --> 00:00:40,419
+tricky bug completely on my own
+
+13
+00:00:40,859 --> 00:00:42,500
+before asking for a second pair of eyes.
+
+14
+00:00:43,421 --> 00:00:46,103
+To fix that,
+I built a strict thirty-minute rule.
+
+15
+00:00:46,683 --> 00:00:48,164
+Whenever I hit a hard blocker,
+
+16
+00:00:48,785 --> 00:00:51,687
+I spend thirty focused
+minutes reproducing the bug,
+
+17
+00:00:52,167 --> 00:00:55,269
+checking logs, and documenting
+what I have already tested.
+
+18
+00:00:55,909 --> 00:00:59,172
+If I am still stuck, I share
+that concise summary with a teammate.
+
+19
+00:00:59,932 --> 00:01:01,853
+It has cut my debugging time in half
+
+20
+00:01:02,354 --> 00:01:04,075
+and made my collaboration much sharper.

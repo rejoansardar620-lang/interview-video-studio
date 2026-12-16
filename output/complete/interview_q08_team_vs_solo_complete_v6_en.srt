@@ -1,0 +1,80 @@
+1
+00:00:00,230 --> 00:00:02,256
+Do you prefer working independently
+
+2
+00:00:02,758 --> 00:00:03,399
+or in a team?
+
+3
+00:00:03,792 --> 00:00:09,222
+When an interviewer asks whether you prefer working
+independently or in a team, never pick only one extreme.
+
+4
+00:00:09,622 --> 00:00:13,042
+Modern software engineering demands
+both modes every single week.
+
+5
+00:00:13,582 --> 00:00:14,952
+Follow a simple three-part structure.
+
+6
+00:00:15,552 --> 00:00:20,412
+First, show that you thrive in collaborative planning,
+design discussions, and constructive code reviews.
+
+7
+00:00:21,212 --> 00:00:26,282
+Second, prove you can take full ownership of independent
+coding execution without constant hand-holding.
+
+8
+00:00:27,242 --> 00:00:31,482
+Third, emphasize clear proactive updates
+so teammates always stay aligned.
+
+9
+00:00:32,032 --> 00:00:34,142
+Keep it balanced, collaborative,
+and dependable.
+
+10
+00:00:34,832 --> 00:00:35,702
+Now, let's take an example.
+
+11
+00:00:36,062 --> 00:00:41,103
+I genuinely enjoy both modes because strong
+engineering needs each one at different
+
+12
+00:00:41,143 --> 00:00:46,965
+stages. I love collaborating with teammates
+during architecture planning, design reviews, and code
+
+13
+00:00:46,985 --> 00:00:50,006
+reviews, where diverse perspectives
+catch blind spots early.
+
+14
+00:00:51,107 --> 00:00:52,807
+Once our approach
+and interfaces are clear,
+
+15
+00:00:53,307 --> 00:00:58,009
+I enjoy taking full independent ownership
+of my module and executing cleanly without
+
+16
+00:00:58,129 --> 00:01:03,791
+needing constant hand-holding. Along the way,
+I post brief proactive updates so everyone
+
+17
+00:01:03,851 --> 00:01:06,452
+stays aligned and nothing
+becomes a last-minute surprise.

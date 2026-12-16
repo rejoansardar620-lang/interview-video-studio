@@ -1,0 +1,35 @@
+1
+00:00:00,010 --> 00:00:02,720
+When an interviewer asks about a challenge you overcame,
+
+2
+00:00:03,120 --> 00:00:06,190
+never blame teammates or ramble without a clear point.
+
+3
+00:00:06,730 --> 00:00:09,980
+Use the classic three-part STAR structure to sound sharp.
+
+4
+00:00:10,730 --> 00:00:14,970
+First, briefly set the crisis or technical blocker in just one or two sentences.
+
+5
+00:00:15,470 --> 00:00:20,740
+Second, focus heavily on the exact actions you took to diagnose the issue and organize the team.
+
+6
+00:00:21,410 --> 00:00:24,930
+Third, close with the measurable winning outcome and what you learned.
+
+7
+00:00:25,620 --> 00:00:26,370
+Keep it structured,
+
+8
+00:00:26,670 --> 00:00:28,340
+accountable, and results-focused.
+
+9
+00:00:28,780 --> 00:00:29,770
+Now, let's take an example.

@@ -1,0 +1,87 @@
+1
+00:00:00,250 --> 00:00:01,880
+Why are you interested in this role?
+
+2
+00:00:02,260 --> 00:00:04,780
+When an interviewer asks
+why you want this role,
+
+3
+00:00:05,070 --> 00:00:08,000
+never say you just need a job
+or any opening.
+
+4
+00:00:08,620 --> 00:00:11,100
+They want to know why this
+exact seat excites you.
+
+5
+00:00:11,850 --> 00:00:13,630
+Follow a simple three-part structure.
+
+6
+00:00:14,160 --> 00:00:17,530
+First, highlight what you genuinely
+enjoy building as an engineer.
+
+7
+00:00:18,240 --> 00:00:23,520
+Second, connect that passion directly to the specific
+tech stack and problems in the job description.
+
+8
+00:00:24,310 --> 00:00:27,740
+Third, show how this role aligns
+with your long-term growth path.
+
+9
+00:00:28,410 --> 00:00:29,050
+Keep it genuine,
+
+10
+00:00:29,360 --> 00:00:30,760
+tailored, and forward-looking.
+
+11
+00:00:31,420 --> 00:00:32,330
+Now, let's take an example.
+
+12
+00:00:32,853 --> 00:00:38,735
+I genuinely enjoy building fast, reliable
+backend services and clean developer tools,
+
+13
+00:00:39,216 --> 00:00:41,096
+which is exactly why this
+role stood out to me.
+
+14
+00:00:41,877 --> 00:00:43,337
+When I studied your engineering blog,
+
+15
+00:00:43,777 --> 00:00:48,159
+I saw your team is scaling real-time
+APIs using modern cloud architecture and
+
+16
+00:00:48,359 --> 00:00:52,740
+automated observability. That matches the
+exact stack I have been building projects in
+
+17
+00:00:52,820 --> 00:00:53,441
+over the past year.
+
+18
+00:00:54,181 --> 00:00:56,982
+Joining this team lets me
+contribute cleanly right away
+
+19
+00:00:57,402 --> 00:01:01,363
+while learning production-scale system
+design from experienced engineers.

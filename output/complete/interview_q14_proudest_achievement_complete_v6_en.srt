@@ -1,0 +1,76 @@
+1
+00:00:00,230 --> 00:00:03,009
+Tell me about an achievement
+you are most proud of.
+
+2
+00:00:03,385 --> 00:00:09,315
+When an interviewer asks about your proudest achievement,
+skip generic grades or passive group credit.
+
+3
+00:00:09,965 --> 00:00:14,975
+Pick a concrete project that proves real
+grit, ownership, and self-driven initiative.
+
+4
+00:00:16,125 --> 00:00:21,185
+First, emphasize the unfamiliar skills or tough
+technical hurdles you learned from scratch.
+
+5
+00:00:21,955 --> 00:00:26,585
+Second, highlight the focused effort and
+engineering discipline you invested to ship it.
+
+6
+00:00:27,565 --> 00:00:32,615
+Third, close with the measurable impact or real
+users who directly benefited from your work.
+
+7
+00:00:33,545 --> 00:00:36,665
+Keep it specific, ambitious,
+and impact-driven.
+
+8
+00:00:37,825 --> 00:00:38,685
+Now, let's take an example.
+
+9
+00:00:39,142 --> 00:00:44,083
+I am most proud of designing
+and shipping a full-stack study and task
+
+10
+00:00:44,203 --> 00:00:46,724
+tracker completely from
+scratch over my summer break.
+
+11
+00:00:47,844 --> 00:00:52,846
+I started with almost zero experience in
+backend authentication or cloud deployment, so
+
+12
+00:00:53,066 --> 00:00:54,907
+I taught myself REST APIs,
+
+13
+00:00:55,387 --> 00:01:00,769
+database migrations, and automated CI pipelines
+over six intense weeks of nightly builds.
+
+14
+00:01:01,969 --> 00:01:05,490
+When I shared it with my campus community,
+over two hundred students actively
+
+15
+00:01:05,570 --> 00:01:06,831
+used it during finals week, which
+
+16
+00:01:07,411 --> 00:01:10,112
+showed me how rewarding
+end-to-end engineering truly is.

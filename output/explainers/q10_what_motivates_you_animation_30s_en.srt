@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,380
+When an interviewer asks what motivates you to do your best work,
+
+2
+00:00:03,660 --> 00:00:07,890
+skip shallow answers like money alone or just ticking off tasks.
+
+3
+00:00:08,290 --> 00:00:11,090
+Show genuine intrinsic drive that lasts.
+
+4
+00:00:11,590 --> 00:00:13,130
+Follow a simple three-part structure.
+
+5
+00:00:13,580 --> 00:00:18,500
+First, highlight the energy you get from solving real user problems that make life easier.
+
+6
+00:00:19,080 --> 00:00:25,140
+Second, describe the deep satisfaction of mastering tough technical challenges and shipping clean code.
+
+7
+00:00:25,680 --> 00:00:29,870
+Third, connect that inner drive directly to the mission of this engineering team.
+
+8
+00:00:30,410 --> 00:00:31,270
+Keep it authentic,
+
+9
+00:00:31,540 --> 00:00:33,130
+energized, and purpose-driven.
+
+10
+00:00:33,750 --> 00:00:34,740
+Now, let's take an example.

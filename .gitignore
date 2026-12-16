@@ -40,3 +40,12 @@ qa_*.png
 # Allow reference videos & SRTs in examples/ (MP4s tracked via Git LFS)
 !examples/*.mp4
 !examples/*.srt
+
+# Tracked Git LFS production assets & deliverables
+!assets/ext_clips/*.mp4
+!assets/tts_wavs/*.wav
+!output/explainers/*.mp4
+!output/explainers/*.srt
+!output/complete/*.mp4
+!output/complete/*.srt
+!output/interview_q01_to_q15_full_complete_en.srt

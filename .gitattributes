@@ -1,1 +1,5 @@
 examples/*.mp4 filter=lfs diff=lfs merge=lfs -text
+assets/ext_clips/*.mp4 filter=lfs diff=lfs merge=lfs -text
+assets/tts_wavs/*.wav filter=lfs diff=lfs merge=lfs -text
+output/explainers/*.mp4 filter=lfs diff=lfs merge=lfs -text
+output/complete/*.mp4 filter=lfs diff=lfs merge=lfs -text

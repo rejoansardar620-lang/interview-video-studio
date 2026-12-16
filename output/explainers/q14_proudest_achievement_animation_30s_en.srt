@@ -1,0 +1,27 @@
+1
+00:00:00,010 --> 00:00:05,940
+When an interviewer asks about your proudest achievement, skip generic grades or passive group credit.
+
+2
+00:00:06,590 --> 00:00:11,600
+Pick a concrete project that proves real grit, ownership, and self-driven initiative.
+
+3
+00:00:12,750 --> 00:00:17,810
+First, emphasize the unfamiliar skills or tough technical hurdles you learned from scratch.
+
+4
+00:00:18,580 --> 00:00:23,210
+Second, highlight the focused effort and engineering discipline you invested to ship it.
+
+5
+00:00:24,190 --> 00:00:29,240
+Third, close with the measurable impact or real users who directly benefited from your work.
+
+6
+00:00:30,170 --> 00:00:33,290
+Keep it specific, ambitious, and impact-driven.
+
+7
+00:00:34,450 --> 00:00:35,310
+Now, let's take an example.

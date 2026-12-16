@@ -1,0 +1,102 @@
+1
+00:00:00,231 --> 00:00:01,521
+How do you handle stress
+
+2
+00:00:01,945 --> 00:00:02,490
+and pressure?
+
+3
+00:00:02,792 --> 00:00:05,732
+When an interviewer asks how
+you handle stress and pressure,
+
+4
+00:00:06,062 --> 00:00:08,282
+never claim you never
+feel stressed at all.
+
+5
+00:00:08,722 --> 00:00:10,812
+They know high-stakes
+deadlines happen to everyone.
+
+6
+00:00:11,422 --> 00:00:13,622
+Instead, use a simple
+three-part structure.
+
+7
+00:00:14,242 --> 00:00:17,602
+First, acknowledge pressure honestly
+and stay calm under chaos.
+
+8
+00:00:18,192 --> 00:00:23,722
+Second, walk through your repeatable process of
+breaking big problems into small prioritized tasks.
+
+9
+00:00:24,352 --> 00:00:29,202
+Third, back it up with a real tight deadline
+you successfully beat without losing quality.
+
+10
+00:00:29,912 --> 00:00:31,712
+Keep it composed, methodical,
+
+11
+00:00:32,002 --> 00:00:32,492
+and proven.
+
+12
+00:00:33,142 --> 00:00:34,182
+Now, let's take an example.
+
+13
+00:00:34,520 --> 00:00:37,442
+I definitely feel pressure
+during high-stakes deadlines,
+
+14
+00:00:37,882 --> 00:00:41,384
+so I rely on a calm,
+repeatable process to stay sharp.
+
+15
+00:00:42,225 --> 00:00:46,027
+First, I step back for five
+minutes to list every open issue,
+
+16
+00:00:46,587 --> 00:00:49,009
+separate critical blockers
+from nice-to-haves,
+
+17
+00:00:49,689 --> 00:00:51,130
+and assign clear milestones.
+
+18
+00:00:51,950 --> 00:00:54,732
+For example, two days
+before a major project demo,
+
+19
+00:00:55,332 --> 00:00:58,334
+our authentication service broke
+after a dependency upgrade.
+
+20
+00:00:59,154 --> 00:01:01,996
+Instead of panicking,
+I isolated the failing module,
+
+21
+00:01:02,476 --> 00:01:05,438
+rolled back safely,
+and patched the root cause overnight.
+
+22
+00:01:06,099 --> 00:01:08,280
+We shipped on time with zero regressions.

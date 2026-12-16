@@ -1,0 +1,35 @@
+1
+00:00:00,010 --> 00:00:05,170
+When an interviewer asks why they should hire you, never sound desperate or beg for a chance.
+
+2
+00:00:05,770 --> 00:00:10,470
+Frame your entire answer around clear value, low risk, and high upside.
+
+3
+00:00:11,130 --> 00:00:13,000
+Follow a simple three-part structure.
+
+4
+00:00:13,590 --> 00:00:17,610
+First, prove your core engineering fundamentals are ready for production work.
+
+5
+00:00:18,180 --> 00:00:22,990
+Second, highlight your ownership mindset and ability to debug tough issues independently.
+
+6
+00:00:23,880 --> 00:00:27,690
+Third, show your fast learning curve so you ramp up quickly on their stack.
+
+7
+00:00:28,470 --> 00:00:29,160
+Keep it confident,
+
+8
+00:00:29,450 --> 00:00:31,460
+value-driven, and concrete.
+
+9
+00:00:32,200 --> 00:00:33,110
+Now, let's take an example.

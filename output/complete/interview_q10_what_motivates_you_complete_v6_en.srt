@@ -1,0 +1,91 @@
+1
+00:00:00,210 --> 00:00:02,679
+What motivates you to do your best work?
+
+2
+00:00:03,083 --> 00:00:06,463
+When an interviewer asks what
+motivates you to do your best work,
+
+3
+00:00:06,743 --> 00:00:10,973
+skip shallow answers like money alone
+or just ticking off tasks.
+
+4
+00:00:11,373 --> 00:00:14,173
+Show genuine intrinsic drive that lasts.
+
+5
+00:00:14,673 --> 00:00:16,213
+Follow a simple three-part structure.
+
+6
+00:00:16,663 --> 00:00:21,583
+First, highlight the energy you get from solving
+real user problems that make life easier.
+
+7
+00:00:22,163 --> 00:00:28,223
+Second, describe the deep satisfaction of mastering
+tough technical challenges and shipping clean code.
+
+8
+00:00:28,763 --> 00:00:32,953
+Third, connect that inner drive directly
+to the mission of this engineering team.
+
+9
+00:00:33,493 --> 00:00:34,353
+Keep it authentic,
+
+10
+00:00:34,623 --> 00:00:36,213
+energized, and purpose-driven.
+
+11
+00:00:36,833 --> 00:00:37,823
+Now, let's take an example.
+
+12
+00:00:38,107 --> 00:00:43,128
+What truly motivates me is seeing
+software I built remove real friction for
+
+13
+00:00:43,248 --> 00:00:47,109
+everyday users. I get a huge
+burst of energy when I tackle a
+
+14
+00:00:47,169 --> 00:00:50,350
+stubborn performance bottleneck
+or architectural puzzle
+
+15
+00:00:50,871 --> 00:00:54,032
+and watch the system become
+noticeably faster and cleaner.
+
+16
+00:00:55,072 --> 00:01:00,494
+Equally important is craftsmanship—shipping
+well-tested code I can be proud of months later.
+
+17
+00:01:01,314 --> 00:01:02,474
+That is why your mission
+
+18
+00:01:02,974 --> 00:01:05,475
+of streamlining developer
+workflows excites me so much;
+
+19
+00:01:06,055 --> 00:01:08,536
+it directly connects
+my technical curiosity
+
+20
+00:01:09,016 --> 00:01:10,297
+to real user impact.

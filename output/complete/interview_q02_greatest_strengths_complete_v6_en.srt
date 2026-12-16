@@ -1,0 +1,86 @@
+1
+00:00:00,211 --> 00:00:01,627
+What are your greatest strengths?
+
+2
+00:00:02,177 --> 00:00:08,947
+When an interviewer asks about your greatest strengths,
+never just rattle off generic adjectives like hardworking or passionate.
+
+3
+00:00:09,357 --> 00:00:11,567
+They want proof you can
+actually deliver results.
+
+4
+00:00:12,247 --> 00:00:14,087
+Follow a simple three-part structure.
+
+5
+00:00:14,687 --> 00:00:17,757
+First, name two specific strengths
+that match the role,
+
+6
+00:00:18,097 --> 00:00:20,517
+like problem-solving and clean execution.
+
+7
+00:00:21,087 --> 00:00:26,637
+Second, back them up with real evidence, like a
+critical bug you diagnosed and fixed under pressure.
+
+8
+00:00:27,297 --> 00:00:30,867
+Third, connect those strengths
+directly to the team's daily work.
+
+9
+00:00:31,357 --> 00:00:32,197
+Keep it specific,
+
+10
+00:00:32,547 --> 00:00:34,047
+evidence-backed, and relevant.
+
+11
+00:00:34,557 --> 00:00:35,727
+Now, let's take an example.
+
+12
+00:00:36,063 --> 00:00:42,927
+My greatest strength is breaking down messy,
+ambiguous engineering problems into clean, maintainable
+
+13
+00:00:43,007 --> 00:00:48,650
+systems. During my last full-stack project,
+our checkout API kept timing out under
+
+14
+00:00:48,730 --> 00:00:54,834
+heavy traffic. Instead of guessing, I profiled
+every database query, redesigned the indexing
+
+15
+00:00:54,894 --> 00:00:57,255
+strategy, and added a
+lightweight caching layer.
+
+16
+00:00:57,936 --> 00:01:03,759
+That single refactor cut average response latency
+by sixty-five percent and completely eliminated
+
+17
+00:01:03,879 --> 00:01:05,460
+failed orders during our launch week.
+
+18
+00:01:06,400 --> 00:01:10,863
+I would bring that same calm, data-driven
+debugging mindset straight to your backend
+
+19
+00:01:10,923 --> 00:01:11,843
+team from day one.

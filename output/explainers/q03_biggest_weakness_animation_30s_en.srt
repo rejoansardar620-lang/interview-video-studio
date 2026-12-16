@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:06,870
+When an interviewer asks about your biggest weakness, skip fake clichés like saying you work too hard or care too much.
+
+2
+00:00:07,170 --> 00:00:08,890
+Recruiters spot those instantly.
+
+3
+00:00:09,440 --> 00:00:11,710
+Instead, use a simple three-part structure.
+
+4
+00:00:12,320 --> 00:00:16,780
+First, share one honest past struggle that is real, not a deal-breaker.
+
+5
+00:00:17,370 --> 00:00:21,760
+Second, explain the exact impact it used to have on your speed or workflow.
+
+6
+00:00:22,410 --> 00:00:26,650
+Third, spend most of your answer showing the concrete system you built to fix it.
+
+7
+00:00:27,260 --> 00:00:28,230
+Keep it self-aware,
+
+8
+00:00:28,600 --> 00:00:30,300
+honest, and growth-focused.
+
+9
+00:00:30,650 --> 00:00:31,710
+Now, let's take an example.

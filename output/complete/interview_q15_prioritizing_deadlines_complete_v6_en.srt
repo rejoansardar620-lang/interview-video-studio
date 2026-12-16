@@ -1,0 +1,76 @@
+1
+00:00:00,290 --> 00:00:03,780
+How do you prioritize tasks
+when you have multiple deadlines?
+
+2
+00:00:04,167 --> 00:00:11,057
+When an interviewer asks how you prioritize multiple
+deadlines, never say you just work longer hours.
+
+3
+00:00:11,687 --> 00:00:17,527
+Hiring managers want a calm, repeatable decision
+system that protects quality every week.
+
+4
+00:00:18,687 --> 00:00:24,397
+First, rank every task by urgency and impact,
+clearing teammate blockers right away.
+
+5
+00:00:25,377 --> 00:00:30,487
+Second, protect focused time blocks on your
+calendar to finish deep engineering work.
+
+6
+00:00:31,567 --> 00:00:37,637
+Third, communicate early and transparently whenever
+two high-priority deadlines start to clash.
+
+7
+00:00:38,437 --> 00:00:41,957
+Keep your approach structured,
+transparent, and reliable.
+
+8
+00:00:42,977 --> 00:00:43,877
+Now, let's take an example.
+
+9
+00:00:44,293 --> 00:00:48,416
+I use a structured urgency-and-impact
+system so nothing slips through the cracks.
+
+10
+00:00:49,197 --> 00:00:50,938
+Each morning, I review every task
+
+11
+00:00:51,458 --> 00:00:55,241
+and immediately clear anything that is
+blocking a teammate or carries the nearest
+
+12
+00:00:55,301 --> 00:01:00,845
+hard deadline. Next, I protect two-hour
+deep-focus blocks on my calendar to tackle
+
+13
+00:01:01,005 --> 00:01:03,246
+complex coding work
+without context switching.
+
+14
+00:01:04,347 --> 00:01:07,069
+Whenever two high-priority
+deadlines genuinely clash,
+
+15
+00:01:07,629 --> 00:01:11,352
+I flag the trade-off early to my
+lead with a clear recommendation so
+
+16
+00:01:11,432 --> 00:01:13,333
+we stay aligned and protect quality.

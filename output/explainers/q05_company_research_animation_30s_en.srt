@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:02,510
+When an interviewer asks what you know about their company,
+
+2
+00:00:02,850 --> 00:00:06,780
+never recite the first line from their homepage or admit you did not check.
+
+3
+00:00:07,180 --> 00:00:08,750
+Show you actually did your homework.
+
+4
+00:00:09,200 --> 00:00:11,300
+Follow a simple three-part structure.
+
+5
+00:00:11,880 --> 00:00:16,120
+First, explain clearly what core products the company builds and who they help.
+
+6
+00:00:16,850 --> 00:00:21,490
+Second, mention one recent product launch, update, or milestone you noticed.
+
+7
+00:00:22,160 --> 00:00:25,620
+Third, share why their engineering culture genuinely excites you.
+
+8
+00:00:26,140 --> 00:00:27,750
+Keep it researched, specific,
+
+9
+00:00:27,990 --> 00:00:28,530
+and authentic.
+
+10
+00:00:29,010 --> 00:00:29,910
+Now, let's take an example.

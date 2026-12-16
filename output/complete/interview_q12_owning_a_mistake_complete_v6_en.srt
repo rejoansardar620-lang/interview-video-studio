@@ -1,0 +1,91 @@
+1
+00:00:00,270 --> 00:00:02,155
+Tell me about a time you made a mistake.
+
+2
+00:00:02,777 --> 00:00:03,900
+How did you fix it?
+
+3
+00:00:04,302 --> 00:00:09,472
+When an interviewer asks about a mistake you
+made, never blame teammates or hide the error.
+
+4
+00:00:09,932 --> 00:00:12,092
+They already know everyone ships bugs.
+
+5
+00:00:12,682 --> 00:00:15,212
+What matters is your
+accountability under pressure.
+
+6
+00:00:16,162 --> 00:00:20,902
+First, own the mistake immediately
+and transparently without making excuses.
+
+7
+00:00:21,782 --> 00:00:27,142
+Second, walk through the fast, concrete
+steps you took to diagnose and fix the issue.
+
+8
+00:00:28,192 --> 00:00:33,022
+Third, share the new habit or automated
+check you built so it never happens again.
+
+9
+00:00:34,012 --> 00:00:35,122
+Keep your story honest,
+
+10
+00:00:35,462 --> 00:00:36,002
+proactive,
+
+11
+00:00:36,362 --> 00:00:37,262
+and growth-focused.
+
+12
+00:00:38,102 --> 00:00:39,352
+Now, let's take an example.
+
+13
+00:00:39,668 --> 00:00:43,830
+During my internship, I pushed a
+quick CSS styling fix to our shared
+
+14
+00:00:43,890 --> 00:00:47,551
+staging branch without running
+the full mobile regression suite,
+
+15
+00:00:48,331 --> 00:00:50,852
+and it broke our navigation
+drawer on smaller screens.
+
+16
+00:00:52,032 --> 00:00:54,533
+As soon as I spotted the bug,
+I owned it openly
+
+17
+00:00:54,993 --> 00:00:58,475
+in our team channel, reverted the
+faulty commit within ten minutes,
+
+18
+00:00:59,175 --> 00:01:02,236
+and shipped a properly tested
+responsive fix that afternoon.
+
+19
+00:01:03,336 --> 00:01:07,098
+Afterward, I added a pre-push automated
+visual check to my workflow, and
+
+20
+00:01:07,878 --> 00:01:09,558
+I never shipped a layout regression again.

@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:06,000
+When an interviewer asks about a team disagreement, never attack your teammate or act stubborn.
+
+2
+00:00:06,830 --> 00:00:12,280
+Great engineering teams separate ego from technical decisions so the best solution wins.
+
+3
+00:00:13,010 --> 00:00:17,150
+First, show that you listened carefully to understand your teammate's point of view.
+
+4
+00:00:17,690 --> 00:00:23,590
+Second, shift the debate from personal opinions to objective requirements and real trade-offs.
+
+5
+00:00:24,530 --> 00:00:29,910
+Third, highlight how the whole team aligned smoothly and shipped a stronger result together.
+
+6
+00:00:30,780 --> 00:00:34,080
+Keep your tone respectful, objective, and collaborative.
+
+7
+00:00:35,020 --> 00:00:35,950
+Now, let's take an example.

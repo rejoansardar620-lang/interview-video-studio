@@ -1,0 +1,85 @@
+1
+00:00:00,251 --> 00:00:01,439
+Why should we hire you?
+
+2
+00:00:01,885 --> 00:00:07,045
+When an interviewer asks why they should hire you,
+never sound desperate or beg for a chance.
+
+3
+00:00:07,645 --> 00:00:12,345
+Frame your entire answer around clear
+value, low risk, and high upside.
+
+4
+00:00:13,005 --> 00:00:14,875
+Follow a simple three-part structure.
+
+5
+00:00:15,465 --> 00:00:19,485
+First, prove your core engineering
+fundamentals are ready for production work.
+
+6
+00:00:20,055 --> 00:00:24,865
+Second, highlight your ownership mindset and
+ability to debug tough issues independently.
+
+7
+00:00:25,755 --> 00:00:29,565
+Third, show your fast learning curve
+so you ramp up quickly on their stack.
+
+8
+00:00:30,345 --> 00:00:31,035
+Keep it confident,
+
+9
+00:00:31,325 --> 00:00:33,335
+value-driven, and concrete.
+
+10
+00:00:34,075 --> 00:00:34,985
+Now, let's take an example.
+
+11
+00:00:35,440 --> 00:00:38,822
+You should hire me because I bring
+solid production fundamentals,
+
+12
+00:00:39,243 --> 00:00:41,364
+high ownership, and a fast learning curve.
+
+13
+00:00:42,065 --> 00:00:46,528
+In my recent projects, I did not just
+write isolated features—I designed the
+
+14
+00:00:46,568 --> 00:00:48,609
+database schemas, wrote automated tests,
+
+15
+00:00:49,090 --> 00:00:52,432
+debugged deployment failures,
+and monitored latency after launch.
+
+16
+00:00:53,173 --> 00:00:56,215
+When I hit an unfamiliar framework,
+I read the docs, build a small
+
+17
+00:00:56,255 --> 00:00:57,976
+prototype, and ramp up within days.
+
+18
+00:00:58,857 --> 00:01:00,938
+That means lower onboarding
+risk for your team
+
+19
+00:01:01,358 --> 00:01:03,540
+and reliable execution from week one.

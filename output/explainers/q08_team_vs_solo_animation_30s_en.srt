@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:05,430
+When an interviewer asks whether you prefer working independently or in a team, never pick only one extreme.
+
+2
+00:00:05,830 --> 00:00:09,250
+Modern software engineering demands both modes every single week.
+
+3
+00:00:09,790 --> 00:00:11,160
+Follow a simple three-part structure.
+
+4
+00:00:11,760 --> 00:00:16,620
+First, show that you thrive in collaborative planning, design discussions, and constructive code reviews.
+
+5
+00:00:17,420 --> 00:00:22,490
+Second, prove you can take full ownership of independent coding execution without constant hand-holding.
+
+6
+00:00:23,450 --> 00:00:27,690
+Third, emphasize clear proactive updates so teammates always stay aligned.
+
+7
+00:00:28,240 --> 00:00:30,350
+Keep it balanced, collaborative, and dependable.
+
+8
+00:00:31,040 --> 00:00:31,910
+Now, let's take an example.

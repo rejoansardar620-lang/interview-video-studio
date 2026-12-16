@@ -1,0 +1,93 @@
+1
+00:00:00,210 --> 00:00:04,140
+How would your teachers, friends,
+or former colleagues describe you?
+
+2
+00:00:04,510 --> 00:00:07,370
+When an interviewer asks how
+others would describe you,
+
+3
+00:00:07,720 --> 00:00:11,060
+never brag blindly
+or rattle off vague compliments.
+
+4
+00:00:11,490 --> 00:00:15,000
+They want grounded self-awareness
+backed by real reactions.
+
+5
+00:00:15,300 --> 00:00:17,090
+Follow a simple three-part structure.
+
+6
+00:00:17,650 --> 00:00:25,200
+First, choose two authentic traits teammates or mentors actually
+notice in you, like reliability and clear communication.
+
+7
+00:00:25,780 --> 00:00:30,750
+Second, connect each trait to how you behave
+during real deadlines or group projects.
+
+8
+00:00:31,330 --> 00:00:35,800
+Third, finish with a quick concrete moment
+where someone thanked you for stepping up.
+
+9
+00:00:36,520 --> 00:00:37,160
+Keep it humble,
+
+10
+00:00:37,530 --> 00:00:38,980
+grounded, and believable.
+
+11
+00:00:39,450 --> 00:00:40,880
+Now, let's take an example.
+
+12
+00:00:41,128 --> 00:00:46,190
+Teammates and mentors usually describe me
+as dependable and clear under deadlines.
+
+13
+00:00:46,950 --> 00:00:49,011
+Whenever we work on group
+engineering projects,
+
+14
+00:00:49,431 --> 00:00:51,712
+I am the person
+who keeps documentation clean,
+
+15
+00:00:52,132 --> 00:00:53,913
+tests edge cases before merging,
+
+16
+00:00:54,513 --> 00:00:56,614
+and follows through on
+every task I commit to.
+
+17
+00:00:57,614 --> 00:01:01,735
+On my last capstone project, our frontend
+lead actually thanked me after demo
+
+18
+00:01:01,815 --> 00:01:06,497
+day because I stayed up to write clear
+API integration guides that unblocked
+
+19
+00:01:06,537 --> 00:01:07,797
+her entire UI sprint.
+
+20
+00:01:08,497 --> 00:01:10,958
+That kind of practical
+reliability is what I aim for.

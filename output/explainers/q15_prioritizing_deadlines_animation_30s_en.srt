@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:06,890
+When an interviewer asks how you prioritize multiple deadlines, never say you just work longer hours.
+
+2
+00:00:07,520 --> 00:00:13,360
+Hiring managers want a calm, repeatable decision system that protects quality every week.
+
+3
+00:00:14,520 --> 00:00:20,230
+First, rank every task by urgency and impact, clearing teammate blockers right away.
+
+4
+00:00:21,210 --> 00:00:26,320
+Second, protect focused time blocks on your calendar to finish deep engineering work.
+
+5
+00:00:27,400 --> 00:00:33,470
+Third, communicate early and transparently whenever two high-priority deadlines start to clash.
+
+6
+00:00:34,270 --> 00:00:37,790
+Keep your approach structured, transparent, and reliable.
+
+7
+00:00:38,810 --> 00:00:39,710
+Now, let's take an example.

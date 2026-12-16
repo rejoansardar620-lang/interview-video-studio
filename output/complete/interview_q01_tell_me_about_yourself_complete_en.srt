@@ -1,0 +1,132 @@
+1
+00:00:00,167 --> 00:00:04,471
+One door. 15 job interview questions
+that decide whether you get the
+
+2
+00:00:04,471 --> 00:00:08,314
+offer. Today, I'm stepping
+inside to decode every trap,
+
+3
+00:00:08,314 --> 00:00:11,375
+every framework, and every winning answer.
+
+4
+00:00:12,150 --> 00:00:12,900
+Tell me about yourself.
+
+5
+00:00:13,853 --> 00:00:16,293
+When an interviewer says,
+'Tell me about yourself,'
+
+6
+00:00:16,533 --> 00:00:19,173
+they are not asking for
+your entire life story.
+
+7
+00:00:19,643 --> 00:00:24,433
+They want a crisp, 60-second pitch that
+connects your background directly to this role.
+
+8
+00:00:25,453 --> 00:00:27,173
+Follow a simple three-part structure.
+
+9
+00:00:27,653 --> 00:00:29,143
+Start with your current foundation,
+
+10
+00:00:29,343 --> 00:00:31,453
+your degree and core technical skills.
+
+11
+00:00:32,133 --> 00:00:33,713
+Then back it up with real proof,
+
+12
+00:00:33,953 --> 00:00:36,993
+like a standout project
+and measurable internship impact.
+
+13
+00:00:37,533 --> 00:00:39,253
+Finally, connect the dots to the future.
+
+14
+00:00:39,723 --> 00:00:42,523
+Show why you want this exact
+Software Engineer role,
+
+15
+00:00:42,803 --> 00:00:45,103
+and how you plan to contribute
+to the team from day one.
+
+16
+00:00:46,003 --> 00:00:46,773
+Keep it confident,
+
+17
+00:00:46,993 --> 00:00:47,673
+structured,
+
+18
+00:00:47,883 --> 00:00:48,873
+and under one minute.
+
+19
+00:00:49,413 --> 00:00:50,383
+Now, let's take an example.
+
+20
+00:00:51,025 --> 00:00:55,428
+Sure. So, I recently graduated
+with a degree in Computer Science,
+
+21
+00:00:55,428 --> 00:00:58,092
+where I built a strong
+foundation in programming,
+
+22
+00:00:58,092 --> 00:01:00,940
+data structures,
+and full-stack web development.
+
+23
+00:01:00,940 --> 00:01:05,046
+During my final year, I built a
+web application that helps students
+
+24
+00:01:05,046 --> 00:01:07,679
+organize study schedules
+and track deadlines.
+
+25
+00:01:07,679 --> 00:01:12,021
+And, uh, I also completed a three-month
+internship where I fixed bugs
+
+26
+00:01:12,021 --> 00:01:15,022
+and improved page load times
+on an internal dashboard.
+
+27
+00:01:15,022 --> 00:01:19,736
+Now, I'm looking to start my career
+as an entry-level Software Engineer,
+
+28
+00:01:19,736 --> 00:01:21,053
+where I can write clean,
+
+29
+00:01:21,053 --> 00:01:24,858
+reliable code and learn from an
+experienced engineering team.
