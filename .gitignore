@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Rendered Media & Large Binary Assets (keep repo lightweight!)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.m4a
+*.mp3
+*.npy
+*.npz
+output/*.mp4
+output/*.srt
+assets/ext_clips/*.mp4
+assets/tts_wavs/*.wav
+studio_work/
+
+# QA Contact Sheets & Temp Files
+qa_*.png
+*.log
+.DS_Store
+
+# Secrets & Credentials
+.env
+.env.*
+*.pem
+*.key
+*token*
