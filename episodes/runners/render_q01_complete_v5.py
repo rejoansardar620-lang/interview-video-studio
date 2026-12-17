@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-COMPLETE Q01 VIDEO — "Tell Me About Yourself" (V5 Studio Master)
+COMPLETE Q01 VIDEO — "Tell Me About Yourself" (V6 Studio Master — Lip-Sync & CTC Word-Sync Fixed)
 Structure (strictly per user approval):
-  1. Act 0: 11s Door-Entry Intro (exact same intro)
+  1. Act 0: 11s Door-Entry Intro (exact same intro + 20ms CTC word-synced captions)
   2. Act 1: Interviewer asks Q1 ("Tell me about yourself")
   3. Act 2: Approved 37.01s 1:1 Word-Synced Animation Explainer (zero drift!)
-  4. Act 3: Candidate Answers Q1 (cinematic live-action + word-synced captions)
+  4. Act 3: Candidate Answers Q1 (strictly candidate-only clips A4/A3/A5 + P1 pauses; Q3 BANNED + 20ms CTC single-word highlight captions)
   -- NO Act 4 (Interviewer praise/feedback completely removed!) --
 """
 
@@ -34,6 +34,7 @@ APPROVED_ACT2_MP4 = os.path.join(OUT_DIR, "q01_tell_me_about_yourself_animation_
 INTRO_WAV = os.path.join(ROOT, "user_uploaded_files/ttl=63d/tool_generated/v3_intro_puck.wav")
 Q1_ACT2_WAV = os.path.join(ROOT, "user_uploaded_files/ttl=63d/tool_generated/doc_q1_narrator_puck.wav")
 Q1_ACT3_WAV = os.path.join(ROOT, "user_uploaded_files/ttl=63d/tool_generated/doc_q1_candidate_thinking_puck.wav")
+Q01_ALIGN_JSON = os.path.join(ROOT, "configs/forced_alignments_q01.json")
 
 OUT_MP4 = os.path.join(OUT_DIR, "interview_q01_tell_me_about_yourself_complete_1080p.mp4")
 OUT_SRT = os.path.join(OUT_DIR, "interview_q01_tell_me_about_yourself_complete_en.srt")
@@ -93,7 +94,7 @@ def composite_rgba_on_rgb(base_rgb: np.ndarray, overlay_rgba: Image.Image) -> np
 
 
 def build_word_chunks(cues: List[Tuple[float, float, str, str]]):
-    """Break each cue into clean word-timed chunks for high-contrast kinetic captions."""
+    """Fallback proportional word chunker (used only for 4-word Act 1 prompt)."""
     chunks = []
     for s0, s1, text, spk in cues:
         words = text.strip().split()
@@ -112,8 +113,42 @@ def build_word_chunks(cues: List[Tuple[float, float, str, str]]):
     return chunks
 
 
+def build_chunks_from_forced_words(
+    forced_words: List[List],
+    base_t: float,
+    speaker: str,
+    max_words_per_chunk: int = 11,
+):
+    """Build 20ms CTC word-synced caption chunks and SRT entries (matches V6 standard)."""
+    word_timings = [(w, base_t + float(s_rel), base_t + float(e_rel)) for w, s_rel, e_rel in forced_words]
+
+    raw_chunks = []
+    cur = []
+    for idx, item in enumerate(word_timings):
+        cur.append(item)
+        ends_sent = item[0][-1] in ".?!"
+        next_gap = (word_timings[idx + 1][1] - item[2]) if idx + 1 < len(word_timings) else 9.9
+        if len(cur) >= max_words_per_chunk or (ends_sent and len(cur) >= 4) or (next_gap >= 0.42 and len(cur) >= 5):
+            raw_chunks.append(cur)
+            cur = []
+    if cur:
+        raw_chunks.append(cur)
+
+    chunks = []
+    srt_entries = []
+    for ci, grp in enumerate(raw_chunks):
+        c_start = grp[0][1]
+        c_end = grp[-1][2] + 0.18
+        if ci + 1 < len(raw_chunks):
+            next_s = raw_chunks[ci + 1][0][1]
+            c_end = min(c_end, max(grp[-1][2] + 0.02, next_s - 0.03))
+        chunks.append({"start": c_start, "end": c_end, "speaker": speaker, "words": grp})
+        srt_entries.append(m_sub.SubtitleEntry(c_start, grp[-1][2], " ".join(x[0] for x in grp), speaker))
+    return chunks, srt_entries
+
+
 def draw_live_kinetic_caption(rgb: np.ndarray, chunk: dict, now_t: float) -> np.ndarray:
-    """High-contrast word-by-word kinetic caption matching our approved V5 animation style."""
+    """High-contrast single-active-word kinetic caption matching V6 studio standard."""
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(ov, "RGBA")
     f_cap = get_font(FONT_BOLD, 38)
@@ -160,18 +195,29 @@ def draw_live_kinetic_caption(rgb: np.ndarray, chunk: dict, now_t: float) -> np.
     draw.rounded_rectangle([dx0 + 20, dy0 - 24, dx0 + 20 + sw, dy0 + 6], radius=12, fill=(14, 24, 46, 245), outline=spk_col + (255,), width=2)
     draw.text((dx0 + 34, dy0 - 18), spk, font=f_spk, fill=spk_col + (255,))
 
+    # Identify the SINGLE currently spoken word (never overlapping two words)
+    flat_words = [item for line_items, _ in lines for item in line_items]
+    active_global_idx = -1
+    for gi, (w, ws, we, ww) in enumerate(flat_words):
+        next_ws = flat_words[gi + 1][1] if gi + 1 < len(flat_words) else (we + 0.25)
+        if ws - 0.015 <= now_t < next_ws - 0.015 and now_t <= we + 0.20:
+            active_global_idx = gi
+            break
+
     start_y = dy0 + (dock_h - n_lines * 52) / 2 + 4
+    gi_cursor = 0
     for li, (line_items, lw) in enumerate(lines):
         x = (W - lw) / 2
         y = start_y + li * 52
         for w, ws, we, ww in line_items:
-            if now_t >= ws - 0.02:
-                if ws - 0.02 <= now_t <= we + 0.06:
+            if now_t >= ws - 0.015:
+                if gi_cursor == active_global_idx:
                     draw.rounded_rectangle([x - 10, y - 4, x + ww + 10, y + 44], radius=10, fill=GOLD + (255,))
                     draw.text((x, y), w, font=f_cap, fill=BG_TOP + (255,))
                 else:
                     draw.text((x, y), w, font=f_cap, fill=WHITE + (245,))
             x += ww + space_w
+            gi_cursor += 1
 
     return composite_rgba_on_rgb(rgb, ov)
 
@@ -220,7 +266,7 @@ def draw_act3_live_hud(rgb: np.ndarray, lt: float, dur: float) -> np.ndarray:
 
 def main():
     t0 = time.time()
-    print("[V5 Complete Q01] Preparing 4-part timeline (Intro -> Question -> Synced Animation -> Candidate Answer; NO Act 4)...", flush=True)
+    print("[V6 Complete Q01] Preparing 4-part timeline (Intro -> Question -> Synced Animation -> Candidate-Only Answer; Q3 BANNED)...", flush=True)
 
     # 1. Load exact voice stems (Act 2 has ZERO pad so it locks 100% to APPROVED_ACT2_MP4!)
     a_intro = m_aud.process_voice_stem(INTRO_WAV, speaker="puck", pad_start_sec=0.15, pad_end_sec=0.25)
@@ -231,7 +277,7 @@ def main():
     # Probe exact frame count of APPROVED_ACT2_MP4 so Act 2 audio & video match to the single frame!
     cap_a2 = cv2.VideoCapture(APPROVED_ACT2_MP4)
     nf_act2_vid = int(cap_a2.get(cv2.CAP_PROP_FRAME_COUNT))
-    print(f"[V5 Complete Q01] Approved Act 2 animation frames: {nf_act2_vid} ({nf_act2_vid / FPS:.3f}s)", flush=True)
+    print(f"[V6 Complete Q01] Approved Act 2 animation frames: {nf_act2_vid} ({nf_act2_vid / FPS:.3f}s)", flush=True)
 
     def fit_frames(arr: np.ndarray, force_nf: int = None) -> Tuple[np.ndarray, int]:
         nf = force_nf if force_nf is not None else int(round((len(arr) / SR) * FPS))
@@ -260,7 +306,7 @@ def main():
     total_dur = total_frames / FPS
     for name, (f0, f1, s0, sd) in starts.items():
         print(f"  Segment {name:6s}: {s0:6.2f}s -> {s0+sd:6.2f}s ({sd:5.2f}s, {f1-f0} frames)", flush=True)
-    print(f"[V5 Complete Q01] Total duration: {total_dur:.2f}s ({total_frames} frames @ {FPS}fps)", flush=True)
+    print(f"[V6 Complete Q01] Total duration: {total_dur:.2f}s ({total_frames} frames @ {FPS}fps)", flush=True)
 
     # 2. Mix unified studio audio (voice + ducked underscore + room tone + exact V5 synced SFX!)
     voice_bus = np.vstack([s[2] for s in segs])
@@ -297,8 +343,8 @@ def main():
     fade_n = min(int(0.6 * SR), len(mix))
     mix[-fade_n:] *= np.linspace(1.0, 0.0, fade_n, dtype=np.float32)[:, None]
 
-    premix_wav = "/dev/shm/v5_q1_complete_premix.wav"
-    master_m4a = "/dev/shm/v5_q1_complete_master.m4a"
+    premix_wav = "/dev/shm/v6_q1_complete_premix.wav"
+    master_m4a = "/dev/shm/v6_q1_complete_master.m4a"
     m_aud.save_wav_pcm(premix_wav, mix, sr=SR)
     _, _, report = m_aud.master_audio_two_pass(
         premix_wav, master_m4a, target_i=-14.0, target_tp=-1.5, target_lra=7.0, output_format="aac", aac_bitrate="320k"
@@ -306,52 +352,56 @@ def main():
     os.remove(premix_wav)
     print(f"[Audio] Unified Master Report: {report}", flush=True)
 
-    # 3. Build unified SRT + live-action kinetic captions (Intro, Act 1, Act 3 — Act 2 already has baked V5 captions!)
+    # 3. Build unified SRT + 20ms CTC word-synced live-action kinetic captions (Intro, Act 1, Act 3)
     manifest = json.load(open(os.path.join(STUDIO_DIR, "audio/dialogue_sync_manifest.json")))
     q1m = manifest["questions"][0]["acts"]
+    q01_fa = json.load(open(Q01_ALIGN_JSON))
 
-    intro_text = "One door. 15 job interview questions that decide whether you get the offer. Today, I'm stepping inside to decode every trap, every framework, and every winning answer."
-    intro_an = m_dial.analyze_wav_file(INTRO_WAV, fps=FPS, pad_start_sec=0.15, pad_end_sec=0.25)
-    intro_cues = m_dial.align_subtitles_to_speech(intro_text, intro_an, time_offset=0.0)
-
-    live_cues: List[Tuple[float, float, str, str]] = []
+    kinetic_chunks = []
     srt_entries: List[m_sub.SubtitleEntry] = []
 
-    for c in intro_cues:
-        live_cues.append((c.start, c.end, c.text, "HOST"))
-        srt_entries.append(m_sub.SubtitleEntry(c.start, c.end, c.text, "HOST"))
+    # Intro (20ms CTC forced word alignment)
+    intro_chunks, intro_srts = build_chunks_from_forced_words(
+        q01_fa["intro"], base_t=0.15, speaker="HOST", max_words_per_chunk=11
+    )
+    kinetic_chunks.extend(intro_chunks)
+    srt_entries.extend(intro_srts)
 
     # Act 1 (Interviewer)
     t_off_a1 = starts["act1"][2] + 0.15
+    a1_cues = []
     for c in q1m["act1"].get("aligned_cues", []):
         s0, s1 = t_off_a1 + c["start"], t_off_a1 + c["end"]
-        live_cues.append((s0, s1, c["text"], "INTERVIEWER"))
+        a1_cues.append((s0, s1, c["text"], "INTERVIEWER"))
         srt_entries.append(m_sub.SubtitleEntry(s0, s1, c["text"], "INTERVIEWER"))
+    kinetic_chunks.extend(build_word_chunks(a1_cues))
 
     # Act 2 (SRT only — video already has exact V5 kinetic captions!)
     for pid, ps, pe, ptxt in v5_anim.PHRASES:
         srt_entries.append(m_sub.SubtitleEntry(t_a2 + ps, t_a2 + pe, ptxt, "COACH"))
 
-    # Act 3 (Candidate)
-    t_off_a3 = starts["act3"][2] + 0.15
-    for c in q1m["act3"].get("aligned_cues", []):
-        s0, s1 = t_off_a3 + c["start"], t_off_a3 + c["end"]
-        live_cues.append((s0, s1, c["text"], "CANDIDATE"))
-        srt_entries.append(m_sub.SubtitleEntry(s0, s1, c["text"], "CANDIDATE"))
+    # Act 3 (Candidate — 20ms CTC forced word alignment)
+    act3_chunks, act3_srts = build_chunks_from_forced_words(
+        q01_fa["act3"], base_t=starts["act3"][2] + 0.15, speaker="CANDIDATE", max_words_per_chunk=11
+    )
+    kinetic_chunks.extend(act3_chunks)
+    srt_entries.extend(act3_srts)
 
     m_sub.export_srt(srt_entries, OUT_SRT, include_speaker_prefix=False, auto_fix_overlaps=True, validate=True)
-    kinetic_chunks = build_word_chunks(live_cues)
-    print(f"[SRT] Exported unified SRT -> {OUT_SRT}", flush=True)
+    print(f"[SRT] Exported unified CTC-synced SRT -> {OUT_SRT} ({len(srt_entries)} cues)", flush=True)
 
-    # 4. Load verified steady live-action clips + Act 3 speech states
+    # 4. Load verified steady live-action clips (Q3 PERMANENTLY REMOVED!)
     clips = {
         "intro": load_clip(os.path.join(EXT_CLIPS, "intro.mp4")),
         "Q2": load_clip(os.path.join(EXT_CLIPS, "Q2.mp4")),
         "A4": load_clip(os.path.join(EXT_CLIPS, "A4.mp4")),
         "A3": load_clip(os.path.join(EXT_CLIPS, "A3.mp4")),
         "P1": load_clip(os.path.join(EXT_CLIPS, "P1.mp4")),
-        "Q3": load_clip(os.path.join(EXT_CLIPS, "Q3.mp4")),
     }
+    a5_path = os.path.join(EXT_CLIPS, "A5.mp4")
+    if os.path.exists(a5_path):
+        clips["A5"] = load_clip(a5_path)
+
     sig3, sr3 = m_char.load_wav_mono(Q1_ACT3_WAV)
     act3_states, _, _ = m_char.plan_answer_timeline(sig3, sr3, nf_act3, seed=1)
 
@@ -386,10 +436,11 @@ def main():
         OUT_MP4,
     ]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    print(f"[V5 Complete Q01] Streaming {total_frames} frames...", flush=True)
+    print(f"[V6 Complete Q01] Streaming {total_frames} frames...", flush=True)
 
     c_idx = 0
     last_a2_rgb = None
+    dur_a3 = starts["act3"][3]
     for gf in range(total_frames):
         now_t = gf / FPS
         in_act2 = False
@@ -427,15 +478,21 @@ def main():
             lt = lf / FPS
             st_obj = act3_states[min(lf, len(act3_states) - 1)]
             st_name = st_obj.value if hasattr(st_obj, "value") else str(st_obj)
-            if "REACTION" in st_name or "INTERVIEWER" in st_name:
-                rgb = get_live_rgb("Q3", lf, "SHOT_REACTION_CUTAWAY")
-            elif "THINK" in st_name or "PAUSE" in st_name or "LISTEN" in st_name:
+            if "THINK" in st_name or "PAUSE" in st_name or "LISTEN" in st_name:
+                # Candidate pauses with mouth closed; interviewer mouth is also closed in P1
                 rgb = get_live_rgb("P1", lf, "SHOT_CANDIDATE_CLOSEUP")
             else:
-                ck = "A4" if (lt < 16.0 or lt > 26.0) else "A3"
-                sh = "SHOT_CANDIDATE_MEDIUM" if lt < 18.0 else "SHOT_CANDIDATE_CLOSEUP"
+                # Strictly candidate-speaking clips ONLY (A4 / A3 / A5) — NEVER Q3/Q2!
+                if lt < dur_a3 * 0.36:
+                    ck, sh = "A4", "SHOT_CANDIDATE_MEDIUM"
+                elif lt < dur_a3 * 0.68:
+                    ck, sh = "A3", "SHOT_CANDIDATE_CLOSEUP"
+                elif "A5" in clips and lt < dur_a3 * 0.85:
+                    ck, sh = "A5", "SHOT_CANDIDATE_MEDIUM"
+                else:
+                    ck, sh = "A4", "SHOT_CANDIDATE_MEDIUM"
                 rgb = get_live_rgb(ck, lf, sh)
-            rgb = draw_act3_live_hud(rgb, lt, starts["act3"][3])
+            rgb = draw_act3_live_hud(rgb, lt, dur_a3)
 
         # Draw live-action kinetic captions ONLY outside Act 2 (Act 2 already has exact baked V5 captions!)
         if not in_act2:

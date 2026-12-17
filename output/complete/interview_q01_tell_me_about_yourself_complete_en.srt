@@ -1,15 +1,15 @@
 1
-00:00:00,167 --> 00:00:04,471
+00:00:00,330 --> 00:00:04,434
 One door. 15 job interview questions
-that decide whether you get the
+that decide whether you get
 
 2
-00:00:04,471 --> 00:00:08,314
-offer. Today, I'm stepping
+00:00:04,474 --> 00:00:08,497
+the offer. Today, I'm stepping
 inside to decode every trap,
 
 3
-00:00:08,314 --> 00:00:11,375
+00:00:09,138 --> 00:00:11,400
 every framework, and every winning answer.
 
 4
@@ -83,50 +83,45 @@ and under one minute.
 Now, let's take an example.
 
 20
-00:00:51,025 --> 00:00:55,428
+00:00:51,105 --> 00:00:55,548
 Sure. So, I recently graduated
 with a degree in Computer Science,
 
 21
-00:00:55,428 --> 00:00:58,092
-where I built a strong
-foundation in programming,
+00:00:55,808 --> 00:01:00,010
+where I built a strong foundation
+in programming, data structures, and
 
 22
-00:00:58,092 --> 00:01:00,940
-data structures,
-and full-stack web development.
+00:01:00,130 --> 00:01:04,473
+full-stack web development.
+During my final year, I built a web
 
 23
-00:01:00,940 --> 00:01:05,046
-During my final year, I built a
-web application that helps students
+00:01:04,553 --> 00:01:08,515
+application that helps students organize
+study schedules and track deadlines.
 
 24
-00:01:05,046 --> 00:01:07,679
-organize study schedules
-and track deadlines.
+00:01:09,496 --> 00:01:12,598
+And, uh, I also completed a
+three-month internship where I fixed
 
 25
-00:01:07,679 --> 00:01:12,021
-And, uh, I also completed a three-month
-internship where I fixed bugs
+00:01:12,658 --> 00:01:15,920
+bugs and improved page load
+times on an internal dashboard.
 
 26
-00:01:12,021 --> 00:01:15,022
-and improved page load times
-on an internal dashboard.
+00:01:16,960 --> 00:01:19,702
+Now, I'm looking to start my
+career as an entry-level Software
 
 27
-00:01:15,022 --> 00:01:19,736
-Now, I'm looking to start my career
-as an entry-level Software Engineer,
+00:01:19,742 --> 00:01:21,443
+Engineer, where I can write clean,
 
 28
-00:01:19,736 --> 00:01:21,053
-where I can write clean,
-
-29
-00:01:21,053 --> 00:01:24,858
+00:01:21,983 --> 00:01:24,905
 reliable code and learn from an
 experienced engineering team.

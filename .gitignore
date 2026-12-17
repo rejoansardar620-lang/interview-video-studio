@@ -49,3 +49,4 @@ qa_*.png
 !output/complete/*.mp4
 !output/complete/*.srt
 !output/interview_q01_to_q15_full_complete_en.srt
+!output/shorts/*.mp4
